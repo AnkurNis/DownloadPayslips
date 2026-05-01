@@ -1,0 +1,9 @@
+{
+  "properties": [
+    {
+      "name": "app.pin",
+      "type": "java.lang.String",
+      "description": "6-digit access PIN for the application. Override in production via the APP_PIN environment variable on Railway."
+    }
+  ]
+}

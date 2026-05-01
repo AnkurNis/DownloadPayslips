@@ -1,0 +1,6 @@
+# Tell Railway's auto-detector to ignore the frontend and backend folders
+# so it doesn't try to auto-detect them as standalone Node or Maven apps.
+# Railway will use the Dockerfile as specified in railway.toml instead.
+frontend/node_modules
+frontend/dist
+backend/target

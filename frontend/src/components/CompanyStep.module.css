@@ -1,0 +1,119 @@
+.card {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  padding: 1.75rem;
+}
+
+.title { font-size: 16px; font-weight: 600; color: #1a1a2e; margin-bottom: 4px; }
+.sub   { font-size: 13px; color: #6b7280; margin-bottom: 1.5rem; }
+
+/* ── Company preview box ────────────────────────────────────────────── */
+.companyPreview {
+  background: #f8faff;
+  border: 1px solid #dce8fb;
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.previewHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0.75rem;
+}
+
+.previewIcon { font-size: 16px; }
+
+.previewLabel {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #002060;
+}
+
+.previewGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.previewItem {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 8px;
+  align-items: baseline;
+}
+
+.previewKey {
+  font-size: 11px;
+  font-weight: 600;
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.previewVal {
+  font-size: 12px;
+  color: #1a1a2e;
+  line-height: 1.4;
+}
+
+/* ── Period selectors ───────────────────────────────────────────────── */
+.periodRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 1.5rem;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #6b7280;
+}
+
+select {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  color: #1a1a2e;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.15s;
+  cursor: pointer;
+}
+
+select:focus { border-color: #0066cc; }
+
+/* ── Actions ────────────────────────────────────────────────────────── */
+.actions { display: flex; gap: 10px; }
+
+.btnOutline {
+  padding: 9px 20px; border-radius: 8px; font-size: 13px; font-weight: 500;
+  background: #fff; border: 1px solid #d1d5db; color: #1a1a2e;
+  cursor: pointer; font-family: inherit; transition: background 0.15s;
+}
+.btnOutline:hover { background: #f3f4f6; }
+
+.btnAccent {
+  padding: 9px 20px; border-radius: 8px; font-size: 13px; font-weight: 500;
+  background: #002060; border: none; color: #fff;
+  cursor: pointer; font-family: inherit; transition: background 0.15s;
+}
+.btnAccent:hover { background: #003494; }
+
+@media (max-width: 480px) {
+  .periodRow { grid-template-columns: 1fr; }
+}

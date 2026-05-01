@@ -1,0 +1,57 @@
+.card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  padding: 1.75rem;
+}
+
+.title { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+.sub   { font-size: 13px; color: var(--text2); margin-bottom: 1.25rem; }
+
+.tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 16px;
+  background: #e6f9f4;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  font-size: 13px;
+  color: #00664a;
+  line-height: 1.5;
+}
+
+.zone {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 3.5rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.zone:hover, .drag {
+  border-color: var(--accent);
+  background: #fff5f6;
+}
+
+.loading {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.icon {
+  font-size: 36px;
+  margin-bottom: 1rem;
+}
+
+.zoneTitle {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.zoneSub {
+  font-size: 13px;
+  color: var(--text2);
+}

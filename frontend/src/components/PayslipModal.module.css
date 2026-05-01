@@ -1,0 +1,139 @@
+/* ── Shell ─────────────────────────────────────────────────────────── */
+.overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.55);
+  z-index: 300;
+  display: flex; align-items: flex-start; justify-content: center;
+  padding: 1.5rem 1rem; overflow-y: auto;
+}
+.modal {
+  background: #fff; border-radius: 10px;
+  width: 100%; max-width: 720px;
+  overflow: hidden; margin: auto;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.22);
+}
+
+/* ── Toolbar ─────────────────────────────────────────────────────────── */
+.toolbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0.8rem 1.25rem;
+  background: #f4f4f4; border-bottom: 1px solid #e0e0e0;
+}
+.toolbarTitle { font-size: 13px; font-weight: 600; color: #1a1a2e; }
+.toolbarActions { display: flex; gap: 8px; align-items: center; }
+.dlBtn {
+  padding: 6px 14px; background: #002060; color: #fff;
+  border: none; border-radius: 6px; font-size: 12px; font-weight: 600;
+  cursor: pointer; font-family: inherit; transition: background 0.15s;
+}
+.dlBtn:hover { background: #0066cc; }
+.closeBtn {
+  background: none; border: none; font-size: 22px;
+  color: #888; cursor: pointer; line-height: 1; padding: 0 4px;
+}
+
+/* ── Body ────────────────────────────────────────────────────────────── */
+.body {
+  padding: 1.25rem 1.5rem 1.5rem;
+  max-height: 84vh; overflow-y: auto;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 12px; color: #1e1e1e;
+}
+
+/* ── Header ──────────────────────────────────────────────────────────── */
+.psHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  background: #002060; padding: 12px 16px; border-radius: 6px;
+  margin-bottom: 12px;
+}
+.companyName {
+  font-size: 14px; font-weight: 700; color: #fff;
+  text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px;
+}
+.periodLine { font-size: 9px; font-weight: 600; color: #b4cff5; letter-spacing: 0.8px; }
+.logo { height: 48px; width: auto; object-fit: contain; }
+
+/* ── Section Label ───────────────────────────────────────────────────── */
+.sectionLabel {
+  font-size: 8.5px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.8px; color: #555;
+  border-bottom: 1.5px solid #ccc;
+  padding-bottom: 3px; margin-bottom: 6px; margin-top: 10px;
+}
+
+/* ── Employee Info Table ─────────────────────────────────────────────── */
+.infoTable {
+  width: 100%; border-collapse: collapse;
+  border: 1px solid #e0e0e0; margin-bottom: 4px;
+}
+.rowShaded { background: #f8f8f8; }
+.infoTable tr:not(.rowShaded) { background: #fff; }
+.infoLabel {
+  padding: 5px 8px; font-size: 10px; font-weight: 700; color: #666;
+  width: 18%; border-right: 1px solid #e8e8e8; border-bottom: 1px solid #ebebeb;
+}
+.infoValue {
+  padding: 5px 8px; font-size: 10.5px; color: #1e1e1e;
+  width: 32%; border-right: 1px solid #e8e8e8; border-bottom: 1px solid #ebebeb;
+}
+
+/* ── Earnings / Deductions ───────────────────────────────────────────── */
+.earndedGrid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 10px;
+}
+.amtTable { width: 100%; border-collapse: collapse; border: 1px solid #e0e0e0; }
+.colHdr {
+  background: #f2f2f2; padding: 6px 8px;
+  font-size: 9.5px; font-weight: 700; color: #555;
+  text-align: left; border-bottom: 1px solid #ccc;
+}
+.rowShaded .amtLabel,
+.rowShaded .amtVal { background: #f8f8f8; }
+.amtLabel {
+  padding: 5px 8px; font-size: 10px; color: #1e1e1e;
+  border-bottom: 1px solid #ebebeb;
+}
+.amtVal {
+  padding: 5px 8px; font-size: 10px; font-weight: 600; color: #1e1e1e;
+  border-bottom: 1px solid #ebebeb;
+}
+.right { text-align: right; }
+
+/* Total row at bottom of each table */
+.totalRow { background: #e8e8e8; }
+.totalLabel { padding: 6px 8px; font-size: 10px; font-weight: 700; color: #1e1e1e; }
+.totalVal   { padding: 6px 8px; font-size: 10px; font-weight: 700; color: #1e1e1e; }
+
+/* ── Net Pay bar ─────────────────────────────────────────────────────── */
+.netBar {
+  display: flex; align-items: center; justify-content: space-between;
+  background: #0066cc; border-radius: 6px;
+  padding: 10px 16px; margin-bottom: 14px;
+}
+.netFormula { font-size: 9px; color: #c0deff; font-style: italic; }
+.netRight { display: flex; flex-direction: column; align-items: flex-end; }
+.netLabel { font-size: 8px; font-weight: 700; color: #c0deff; letter-spacing: 1px; margin-bottom: 2px; }
+.netAmount { font-size: 17px; font-weight: 700; color: #fff; }
+
+/* ── Signature + Footer ──────────────────────────────────────────────── */
+.footer {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  border-top: 1px solid #e0e0e0; padding-top: 10px;
+}
+.sigBlock { display: flex; flex-direction: column; gap: 3px; }
+.sigImg { height: 50px; width: auto; object-fit: contain; }
+.sigLabel { font-size: 9px; color: #888; font-style: italic; }
+.sigCompany { font-size: 9.5px; font-weight: 700; color: #1e1e1e; }
+
+.addrBlock { text-align: right; }
+.addrName { font-size: 10px; font-weight: 700; color: #1e1e1e; margin-bottom: 3px; }
+.addrLine { font-size: 8.5px; color: #777; line-height: 1.6; }
+
+.disclaimer {
+  margin-top: 10px; padding-top: 6px; border-top: 1px solid #eee;
+  font-size: 8px; color: #aaa; text-align: center; font-style: italic;
+}
+
+@media (max-width: 580px) {
+  .earndedGrid { grid-template-columns: 1fr; }
+}
